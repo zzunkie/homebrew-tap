@@ -7,7 +7,7 @@ cask "yardlet" do
 
   url "https://dl.yardlet.app/homebrew/#{arch}/#{version}"
   name "Yardlet"
-  desc "Lightweight, non-intrusive, yet versatile ADE for Claude Code and Codex"
+  desc "Lightweight, non-intrusive, yet versatile ADE for Claude Code, Codex, and more"
   homepage "https://yardlet.app/"
 
   livecheck do
