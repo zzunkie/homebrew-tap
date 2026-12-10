@@ -1,9 +1,9 @@
 cask "yardlet" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.11.28"
-  sha256 arm:   "98c14287172c75de68e7a9fb5dbe24345df9abd7360306bf9309fde83bd1abda",
-         intel: "29102d35b5cbb84c8919137d17c2a65a55dcf12f44cc47d4fa3a22c77e7e0384"
+  version "0.11.29"
+  sha256 arm:   "dfc68a9bf83906fafe48ed8cc5812cd451535874430be2e2daac25443f72f0bb",
+         intel: "080e249c2f1ad9807535e24abc83630508352504e24de4c45a4c14074ee7672a"
 
   url "https://dl.yardlet.app/homebrew/#{arch}/#{version}"
   name "Yardlet"
